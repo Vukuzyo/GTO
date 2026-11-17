@@ -35,12 +35,12 @@
                 </form>
             </div>
             <div hidden class="aut-block">
-                <form action="" class="aut" >
-                    <input type="email" placeholder="Почта">
-                    <input type="password" placeholder="Пароль">
-                    <button id="toLk">Войти</button>
+                <form action="vendor/autorisation.php" class="aut" method="post">
+                    <input type="email" placeholder="Почта" name="email">
+                    <input type="password" placeholder="Пароль" name="password">
+                    <button>Войти</button>
                     <label for="" class="to-reg">Нет аккаунта? Зарегестрироваться</label>
-            </form>
+                </form>
             </div>
             
             <div class="thee-lines l-r-head">
@@ -79,14 +79,6 @@
         l_r_footer.style.transform = "translateY(120px) rotate(-45deg)";
     })
     
-    to_lk = document.getElementById('toLk');
-    // console.log(to_lk)
-    to_lk.addEventListener('click', ()=>{
-        event.preventDefault(); 
-        window.location.href = 'lk.html'
-
-        
-    });
 
 </script>
 </html>
